@@ -1,0 +1,46 @@
+{
+  "name": "example-mcp-server",
+  "description": "An example MCP Server with weather and calculator tools",
+  "language": "python",
+  "transport": "stdio",
+  "tools": [
+    {
+      "name": "get-weather",
+      "description": "Get current weather for a city",
+      "parameters": [
+        {
+          "name": "city",
+          "type": "string",
+          "description": "City name",
+          "required": true
+        },
+        {
+          "name": "units",
+          "type": "string",
+          "description": "Temperature units (celsius/fahrenheit)",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "calculate",
+      "description": "Perform a mathematical calculation",
+      "parameters": [
+        {
+          "name": "expression",
+          "type": "string",
+          "description": "Mathematical expression to evaluate",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "list-timezones",
+      "description": "List available timezones",
+      "parameters": []
+    }
+  ],
+  "output_dir": "./example-mcp-server",
+  "include_tests": true,
+  "include_gitignore": true
+}
